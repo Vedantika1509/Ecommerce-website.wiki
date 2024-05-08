@@ -30,3 +30,8 @@ Give discounts and add useful features.
 Extensive Product Information.
 
 Other things you can do to make an attractive website: Choose a name for your brand.
+
+## <a name="anchortext" />Requirements
+Front End: HTML, JSP, Servlets, Bootstrap
+
+Back End: MYSQL
