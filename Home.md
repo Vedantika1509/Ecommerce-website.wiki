@@ -13,3 +13,13 @@ This website allows the user to view different templates and designs for differe
 ## <a id="anchortext" />Overview
 
 An ecommerce website is your digital storefront on the internet. It facilitates the transaction between a buyer and seller. It is the virtual space where you showcase products, and online customers make selections. Your website acts as the product shelves, sales staff, and cash register of your online business channel.
+
+## <a name="anchortext" />Features
+User-friendly structure.
+Multiple Payment Options.
+Smartphone-friendly features.
+24/7 customer service.
+User Reviews.
+Give discounts and add useful features.
+Extensive Product Information.
+Other things you can do to make an attractive website: Choose a name for your brand.
