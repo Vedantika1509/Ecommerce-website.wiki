@@ -1,5 +1,7 @@
-## <a id="anchortext" /> Diagram:-
+## <a id="anchortext" /> Online Shopping System:-
 
-![myImage](https://media.giphy.com/media/XRB1uf2F9bGOA/giphy.gif)
+![image](https://github.com/Vedantika1509/Ecommerce-website/assets/97672525/c0ea0478-61c6-41cb-9ad2-95b4a86848c3)
 
-![myImage](https://elogic.co/wp-content/uploads/2022/07/Desired-state-908x1024.jpg)
+
+![image (1)](https://github.com/Vedantika1509/Ecommerce-website/assets/97672525/449d4104-dbcf-434d-911c-178e53ad7ecf)
+
