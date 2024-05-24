@@ -58,13 +58,13 @@ details again.
 well.
 • After the successful completion of the process, a confirmation email will be 
 sent to the user’s registered email id. 
- 6. Payment Facilities:
+ 5. Payment Facilities:
 • Payment details like credit card /debit card/e-wallet details will be taken 
 from the user.
 • Credit card/debit card details will be checked if they are valid or not.
 • From e-wallet, user can add money and pay money, and its history will be 
 viewed to the user.
-5. Transaction History:
+6. Transaction History:
 • Transaction history like the orders which it has placed previously, payment
 history (credit card/debit card details) will be shown to the user.
 6. Service Module: 
