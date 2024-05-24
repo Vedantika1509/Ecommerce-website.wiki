@@ -38,18 +38,18 @@ Back End: MYSQL
 
 ## <a name="anchortext" />Working
 Description of Modules
-1. **Login Module:** User will be able to login using user id and password after they are 
+1.Login Module: User will be able to login using user id and password after they are 
 finished with the registration process.
-2. **User Registration:**
+2.User Registration:
 • Users will be able register themselves with their basic personal like name,
 address, email id, etc.
 • After this an OTP will be sent to the user’s specified email id, which user 
 needs to check and enter the OTP on the website for completing registration 
 process.
-3. **Guest User Shopping:**
+3.Guest User Shopping:
 • Guest user can view different products on the website but cannot place order 
 for any products.
-4. **Registered User Shopping:**
+4.Registered User Shopping:
 • User can view different products on the website and also place order for 
 some products.
 • As the user id already registered in our system, he need not enter those 
