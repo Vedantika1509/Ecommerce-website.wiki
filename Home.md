@@ -4,8 +4,8 @@ This website allows the user to view different templates and designs for differe
 
 |Id |Name| city|
 |---|---|---|
-|Row 1 Column1| Row 1 Column 2| Row 1 Column 3|
-|Row 2 Column1| Row 2 Column 2| Row 2 Column 3|
+|1| veda|satara|
+|2| ram| Pune|
 
 [overview](#Overview)
 
