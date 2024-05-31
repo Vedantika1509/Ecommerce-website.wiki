@@ -12,6 +12,15 @@ You can optionally add a title for a link. This will appear as a tooltip when th
 My favorite search engine is [Google](https://google.com "The best search engine for privacy")
 
 
+**3)URLs and Email Addresses**
+
+To quickly turn a URL or email address into a link, enclose it in angle brackets.
+
+<https://www.markdownguide.org>
+
+<fake@example.com>
+
+
 ## <a id="anchortext" /> Image
 2)To add Image
 
