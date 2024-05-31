@@ -81,6 +81,7 @@ To create a line break or new line (<br>), end a line with two or more spaces, a
 And this is the second line.</p>
 
 
+
 ## <a id="anchortext" /> Blockquotes
 
 
@@ -102,7 +103,6 @@ Blockquotes can be nested. Add a >> in front of the paragraph you want to nest.
 
 **Blockquotes with Other Elements**
 
-
 Blockquotes can contain other Markdown formatted elements. Not all elements can be used — you’ll need to experiment to see which ones work.
 
 > **The quarterly results look great!**
@@ -111,6 +111,7 @@ Blockquotes can contain other Markdown formatted elements. Not all elements can 
 > - Profits were higher than ever.
 >
 >  *Everything* is going according to **plan**
+
 
 
 ## <a id="anchortext" />  Lists
@@ -127,6 +128,7 @@ To create an ordered list, add line items with numbers followed by periods. The 
 
 
 **UnOrdered Lists**
+
 To create an unordered list, add dashes (-), asterisks (*), or plus signs (+) in front of line items. Indent one or more items to create a nested list.
 
 - First item
