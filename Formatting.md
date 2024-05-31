@@ -32,12 +32,17 @@ iii)Strikethrough-
 4) To add List CheckBox
 
  Item A
+
  Item B
+
  Item C
+
 
 - [ ] Item A
 - [x] Item B
 - [x] Item C
+
+
 
 
 ## <a id="anchortext" /> Email
