@@ -81,6 +81,18 @@ To create a line break or new line (<br>), end a line with two or more spaces, a
 And this is the second line.</p>
 
 
+## <a id="anchortext" /> Blockquotes
+
+
+To create a blockquote, add a > in front of a paragraph.
+
+> Dorothy followed her through many of the beautiful rooms in her castle 
+
+
+
+
+
+
 
 
 
