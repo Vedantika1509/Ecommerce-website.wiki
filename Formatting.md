@@ -6,6 +6,7 @@ Below are the syntax that we can use for formatting our wiki pages
 [Link](#LinK)
 
 2)To add Image
+
 ![myImage](https://media.giphy.com/media/XRB1uf2F9bGOA/giphy.gif)
 
 3)To add TEXT-
