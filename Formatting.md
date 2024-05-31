@@ -50,6 +50,21 @@ iii)Strikethrough-
 
 <email@email.com>
 
+## <a id="anchortext" /> Paragraph
+
+<p>I really like using Markdown.</p>
+
+<p>I think I'll use it to format all of my documents from now on.</p>
+
+
+## <a id="anchortext" /> Line Breaks
+
+To create a line break or new line (<br>), end a line with two or more spaces, and then type return.
+
+
+<p>This is the first line.<br>
+And this is the second line.</p>
+
 
 
 
