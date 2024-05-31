@@ -125,7 +125,7 @@ To create an ordered list, add line items with numbers followed by periods. The 
 4. Fourth item
 
 
-## <a id="anchortext" />Unordered Lists
+## <a id="anchortext" /> UnOrdered Lists
 To create an unordered list, add dashes (-), asterisks (*), or plus signs (+) in front of line items. Indent one or more items to create a nested list.
 
 - First item
