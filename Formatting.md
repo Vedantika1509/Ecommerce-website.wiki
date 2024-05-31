@@ -43,8 +43,6 @@ iii)Strikethrough-
 ## <a id="anchortext" /> Email
 5) To add Email
 
-email@email.com
-
 <email@email.com>
 
 
