@@ -11,14 +11,19 @@ Below are the syntax that we can use for formatting our wiki pages
 
 3)To add TEXT-
 
-i)Italic-
-*Italic
+i) Italic-
 
-ii)Bold-
-**Bold
+*Italic*
+
+
+ii) Bold-
+
+**Bold**
+
 
 iii)Strikethrough-
-~~Strikethrough
+
+~~Strikethrough~~
 
 4) To add List CheckBox
  Item A
