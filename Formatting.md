@@ -1,9 +1,15 @@
 Below are the syntax that we can use for formatting our wiki pages
 
 ## <a id="anchortext" /> Link
-1)To add Link-
+**1)Adding  Link**
 
 [Link](#LinK)
+
+**2)Adding Titles**<br>
+
+You can optionally add a title for a link. This will appear as a tooltip when the user hovers over the link. To add a title, enclose it in quotation marks after the URL.
+
+My favorite search engine is [Google](https://google.com "The best search engine for privacy")
 
 
 ## <a id="anchortext" /> Image
