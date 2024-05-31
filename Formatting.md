@@ -86,7 +86,7 @@ And this is the second line.</p>
 
 To create a blockquote, add a > in front of a paragraph.
 
-> Dorothy followed her through many of the beautiful rooms in her castle 
+> The future belongs to those who believe in the beauty of their dreams
 
 
 ## <a id="anchortext" /> Nested Blockquotes
@@ -94,9 +94,9 @@ To create a blockquote, add a > in front of a paragraph.
 
 Blockquotes can be nested. Add a >> in front of the paragraph you want to nest.
 
-> Dorothy followed her through many of the beautiful rooms in her castle.
+> You have brains in your head. You have feet in your shoes. You can steer yourself any direction you choose
 >
->> The Witch bade her clean the pots and kettles and sweep the floor and keep the fire fed with wood.
+>> In the end, it's not the years in your life that count. It's the life in your years
 
 
 
@@ -111,6 +111,26 @@ Blockquotes can contain other Markdown formatted elements. Not all elements can 
 > - Profits were higher than ever.
 >
 >  *Everything* is going according to **plan**
+
+
+## <a id="anchortext" /> Ordered Lists
+
+
+To create an ordered list, add line items with numbers followed by periods. The numbers don’t have to be in numerical order, but the list should start with the number one.
+
+1. First item
+2. Second item
+3. Third item
+4. Fourth item
+
+
+## <a id="anchortext" />Unordered Lists
+To create an unordered list, add dashes (-), asterisks (*), or plus signs (+) in front of line items. Indent one or more items to create a nested list.
+
+- First item
+- Second item
+- Third item
+- Fourth item
 
 
 
