@@ -89,7 +89,7 @@ To create a blockquote, add a > in front of a paragraph.
 > The future belongs to those who believe in the beauty of their dreams
 
 
-## <a id="anchortext" /> Nested Blockquotes
+**Nested Blockquotes**
 
 
 Blockquotes can be nested. Add a >> in front of the paragraph you want to nest.
@@ -100,7 +100,7 @@ Blockquotes can be nested. Add a >> in front of the paragraph you want to nest.
 
 
 
-## <a id="anchortext" /> Blockquotes with Other Elements
+**Blockquotes with Other Elements**
 
 
 Blockquotes can contain other Markdown formatted elements. Not all elements can be used — you’ll need to experiment to see which ones work.
@@ -114,7 +114,8 @@ Blockquotes can contain other Markdown formatted elements. Not all elements can 
 
 
 ## <a id="anchortext" />  Lists
-## <a id="anchortext" /> Ordered Lists
+
+**Ordered Lists**
 
 
 To create an ordered list, add line items with numbers followed by periods. The numbers don’t have to be in numerical order, but the list should start with the number one.
@@ -125,7 +126,7 @@ To create an ordered list, add line items with numbers followed by periods. The 
 4. Fourth item
 
 
-## <a id="anchortext" /> UnOrdered Lists
+**UnOrdered Lists**
 To create an unordered list, add dashes (-), asterisks (*), or plus signs (+) in front of line items. Indent one or more items to create a nested list.
 
 - First item
