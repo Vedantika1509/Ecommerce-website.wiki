@@ -29,9 +29,9 @@ Conversely, if not planned carefully, a careless manual unit test case may execu
 case that involves many software components, and thus preclude the achievement of most if not all of 
 the goals for unit testing. 
 As a consequence, unit testing is traditionally a motivator for programmers to create decoupled and 
-cohesive code bodies. This practice promotes healthy habits in software development. 
+cohesive code bodies. This practice promotes healthy habits in software development.
 
- ## <a name="anchortext" />Manual Testing
+ <p> ## <a name="anchortext" /><br>Manual Testing<p>
 
 ## <a name="anchortext" />System Testing
 System testing of software or hardware is testing conducted on a complete, integrated system to 
