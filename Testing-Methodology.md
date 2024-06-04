@@ -4,7 +4,7 @@
 
    * [Manual Testing](#ManualTesting)
 
->[Automation Testing](#AutomationTesting)
+   * [Automation Testing](#AutomationTesting)
  
 [System Testing](#SystemTesting)
 
