@@ -1,0 +1,6 @@
+[Types of Testing](https://github.com/Vedantika1509/Ecommerce-website/wiki/Testing-Methodology#types-of-testing)
+[Unit Testing](https://github.com/Vedantika1509/Ecommerce-website/wiki/Testing-Methodology#unit-testing)
+> [Manual Testing](https://github.com/Vedantika1509/Ecommerce-website/wiki/Testing-Methodology#manual-testing)
+[System Testing](https://github.com/Vedantika1509/Ecommerce-website/wiki/Testing-Methodology#system-testing)
+[Black Box Testing](https://github.com/Vedantika1509/Ecommerce-website/wiki/Testing-Methodology#black-box-testing)
+[White Box Testing](https://github.com/Vedantika1509/Ecommerce-website/wiki/Testing-Methodology#white-box-testing)
