@@ -12,8 +12,7 @@
 
 [White Box Testing](#WhiteBoxTesting)
 
- * ## <a name="anchortext" />Unit Testing
-
+ ## <a name="anchortext" />Unit Testing
 
 In computer programming, unit testing is a software testing method by which individual units of 
 source code, sets of one or more computer modules together with associated control data, usage 
@@ -35,7 +34,7 @@ As a consequence, unit testing is traditionally a motivator for programmers to c
 cohesive code bodies. This practice promotes healthy habits in software development.
 
 
-  * ## <a name="anchortext" />Manual Testing
+## <a name="anchortext" />Manual Testing
 Manual testing is a technique to test the software that is carried out using the functions and features of an application. In manual software testing, a tester tests the software by following a set of predefined test cases. In this testing, testers make test cases for the codes, test the software, and give the final report about that software.
 
 ## <a name="anchortext" />System Testing
