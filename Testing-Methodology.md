@@ -11,6 +11,7 @@
 
 ## <a name="anchortext" />Unit Testing
 
+
 In computer programming, unit testing is a software testing method by which individual units of 
 source code, sets of one or more computer modules together with associated control data, usage 
 procedures, and operating procedures are tested to determine whether they are fit for use. 
@@ -29,6 +30,8 @@ case that involves many software components, and thus preclude the achievement o
 the goals for unit testing. 
 As a consequence, unit testing is traditionally a motivator for programmers to create decoupled and 
 cohesive code bodies. This practice promotes healthy habits in software development. 
+
+ ## <a name="anchortext" />Manual Testing
 
 ## <a name="anchortext" />System Testing
 System testing of software or hardware is testing conducted on a complete, integrated system to 
