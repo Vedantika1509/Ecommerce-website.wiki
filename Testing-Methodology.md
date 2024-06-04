@@ -1,7 +1,7 @@
 
 ## <a name="anchortext" />Types of Testing
 
-[Unit Testing](#UnitTesting)
+* [Unit Testing](#UnitTesting)
 
   * [Manual Testing](#ManualTesting)
 
