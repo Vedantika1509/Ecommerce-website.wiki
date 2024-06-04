@@ -3,6 +3,10 @@
 
 [Unit Testing](#UnitTesting)
 
+>[Manual Testing](#ManualTesting)
+
+>[Automation Testing](#AutomationTesting)
+ 
 [System Testing](#SystemTesting)
 
 [Black Box Testing](#BlackBoxTesting)
@@ -31,7 +35,7 @@ the goals for unit testing.
 As a consequence, unit testing is traditionally a motivator for programmers to create decoupled and 
 cohesive code bodies. This practice promotes healthy habits in software development.
 
- <p> ## <a name="anchortext" /><br>Manual Testing<p>
+ ## <a name="anchortext" />Manual Testing
 
 ## <a name="anchortext" />System Testing
 System testing of software or hardware is testing conducted on a complete, integrated system to 
