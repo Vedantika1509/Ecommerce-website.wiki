@@ -7,6 +7,8 @@
 
 [Black Box Testing](#BlackBoxTesting)
 
+[White Box Testing](#WhiteBoxTesting)
+
 ## <a name="anchortext" />Unit Testing
 
 In computer programming, unit testing is a software testing method by which individual units of 
@@ -61,6 +63,21 @@ etc.
 Black-box testing also known as Behavioral Testing, is a software testing method in which the 
 internal structure/design/implementation of the item being tested is not known to the tester. 
 These tests can be functional or non-functional, though usually functional. 
+
+## <a name="anchortext" />White Box Testing
+White-box testing also known as clear box testing or glass box testing or transparent box 
+testing and structural testing is a method of testing software that tests internal structures or 
+workings of an application, as opposed to its functionality. In white-box testing an internal 
+perspective of the system, as well as programming skills, are used to design test cases. The 
+tester chooses inputs to exercise paths through the code and determine the expected outputs. 
+This is analogous to testing nodes in a circuit. White-box testing can be applied at the unit, 
+integration and system levels of the software testing process. Although Traditional testers 
+tended to think of white-box testing as being done at the unit level, it is used for integration 
+and system testing more frequently today. It can test paths within a unit, paths between units 
+during integration, and between subsystems during a systemlevel test. Though this method of 
+test design can uncover many errors or problems, It has the potential to miss unimplemented 
+parts of the specification or missing requirements. 
+
 
 
 
