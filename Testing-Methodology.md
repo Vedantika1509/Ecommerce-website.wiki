@@ -3,7 +3,7 @@
 
 [Unit Testing](#UnitTesting)
 
->[Manual Testing](#ManualTesting)
+>## <a name="anchortext" />Manual Testing
 
 >[Automation Testing](#AutomationTesting)
  
