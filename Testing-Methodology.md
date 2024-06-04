@@ -1,4 +1,6 @@
 
+**Types of Testing**
+
 [Unit Testing](#UnitTesting)
 
 [System Testing](#SystemTesting)
