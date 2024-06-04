@@ -1,9 +1,9 @@
 
-[Unit Testing](#Unit Testing)
+[Unit Testing](#UnitTesting)
 
-[System Testing](#System Testing)
+[System Testing](#SystemTesting)
 
-[Black Box Testing](#Black Box Testing)
+[Black Box Testing](#BlackBoxTesting)
 
 ## <a name="anchortext" />Unit Testing
 
