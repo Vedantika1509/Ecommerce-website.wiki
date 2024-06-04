@@ -13,9 +13,6 @@
 [White Box Testing](#WhiteBoxTesting)
 
 
-
-## <a name="anchortext" />Unit Testing
-
 >[Unit Testing](#UnitTesting)
 
 In computer programming, unit testing is a software testing method by which individual units of 
