@@ -12,7 +12,7 @@
 
 [White Box Testing](#WhiteBoxTesting)
 
-> ## <a name="anchortext" />Unit Testing
+## <a name="anchortext" />Unit Testing
 
 In computer programming, unit testing is a software testing method by which individual units of 
 source code, sets of one or more computer modules together with associated control data, usage 
@@ -34,8 +34,21 @@ As a consequence, unit testing is traditionally a motivator for programmers to c
 cohesive code bodies. This practice promotes healthy habits in software development.
 
 
-> ## <a name="anchortext" />Manual Testing
+## <a name="anchortext" />Manual Testing
 Manual testing is a technique to test the software that is carried out using the functions and features of an application. In manual software testing, a tester tests the software by following a set of predefined test cases. In this testing, testers make test cases for the codes, test the software, and give the final report about that software.
+
+## <a name="anchortext" />Automation Testing
+Automation testing involves using specialized software tools to execute pre-scripted tests on a software application before it is released into production. Here are some key points about automation testing:
+
+Efficiency and Speed: Automation allows for quicker test execution compared to manual testing. Automated test scripts can be run frequently without human intervention, leading to faster feedback on issues.
+
+Reduced Manual Effort: Repetitive tasks, such as regression testing, are automated, reducing the burden on manual testers. This efficiency becomes crucial as software expands and the number of test cases grows.
+
+Early Issue Detection: Automation helps identify bugs early in the development cycle, allowing teams to address them promptly. This contributes to better software quality.
+
+Cost-Effectiveness: Although there’s an initial effort in creating and maintaining automated test scripts, the long-term benefits outweigh manual testing costs.
+
+Consistency and Reusability: Automated test scripts can be reused across different test cycles, ensuring consistency and accuracy.
 
 ## <a name="anchortext" />System Testing
 System testing of software or hardware is testing conducted on a complete, integrated system to 
