@@ -1,4 +1,4 @@
- ## <a name="anchortext" />Types of Testing
+## <a name="anchortext" />Types of Testing
 
 [Unit Testing](#UnitTesting) 
 
