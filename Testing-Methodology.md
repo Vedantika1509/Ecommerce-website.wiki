@@ -14,10 +14,7 @@
 
 
 ## <a name="anchortext" />Unit Testing
-  > [Manual Testing](#Manualtesting)
-
-
-## <a name="anchortext" />Manual Testing
+* ## <a name="anchortext" />Manual Testing
 Manual testing is a technique to test the software that is carried out using the functions and features of an application. In manual software testing, a tester tests the software by following a set of predefined test cases. In this testing, testers make test cases for the codes, test the software, and give the final report about that software.
 
 ## <a name="anchortext" />Automation Testing
