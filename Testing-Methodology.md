@@ -100,6 +100,17 @@ during integration, and between subsystems during a systemlevel test. Though thi
 test design can uncover many errors or problems, It has the potential to miss unimplemented 
 parts of the specification or missing requirements. 
 
+```diff
+- text in red
++ text in green
+! text in orange
+# text in gray
+@@ text in purple (and bold)@@
+```
+
+$${\color{red}Red}$$
+$${\color{red}Welcome \space \color{lightblue}To \space \color{orange}Stackoverflow}$$
+
 
 
 
