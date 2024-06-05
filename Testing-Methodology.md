@@ -33,10 +33,10 @@ Conversely, if not planned carefully, a careless manual unit test case may execu
 case that involves many software components, and thus preclude the achievement of most if not all of 
 the goals for unit testing. 
 As a consequence, unit testing is traditionally a motivator for programmers to create decoupled and 
-cohesive code bodies. This practice promotes healthy habits in software development.<br />
+cohesive code bodies. This practice promotes healthy habits in software development. <br />
 
 
-## <a name="anchortext" />Manual Testing<br />
+## <a name="anchortext" />Manual Testing <br />
 Manual testing is a technique to test the software that is carried out using the functions and features of an application. In manual software testing, a tester tests the software by following a set of predefined test cases. In this testing, testers make test cases for the codes, test the software, and give the final report about that software.
 
 ## <a name="anchortext" />Automation Testing
