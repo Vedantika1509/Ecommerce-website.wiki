@@ -65,8 +65,8 @@ is a more limited type of testing; it seeks to detect defects both within the â€
 within the system as a whole.
 
 System testing is performed on the entire system in the context of a Functional Requirement 
-Specification(s) (FRS) and/or a System Requirement Specification (SRS). System testing tests not 
-only the design, but also the behavior and even the believed expectations of the customer. It is also 
+Specification(s) (FRS) and/or a System Requirement Specification (SRS). ```System testing tests not 
+only the design, but also the behavior and even the believed expectations of the customer.``` It is also 
 intended to test up to and beyond the bounds defined in the software/hardware requirements 
 specification(s).
 
