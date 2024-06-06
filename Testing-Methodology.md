@@ -83,7 +83,7 @@ Decision table testing, Equivalence Testing, Boundary Value Analysis, Cause-effe
 Error Guessing, State Transition Testing, Use Case Testing, Domain Analysis, Syntax Testing 
 etc. 
 
-$${\color{red}Black-box\space \ testing\space \ also \space \ known\space \ as\space \ Behavioral\space \ Testing}$$, 
+${\color{red}Black-box\space \ testing\space \ also \space \ known\space \ as\space \ Behavioral\space \ Testing}$, 
 is a software testing method in which the 
 internal structure/design/implementation of the item being tested is not known to the tester. 
 These tests can be functional or non-functional, though usually functional. 
