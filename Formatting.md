@@ -136,6 +136,31 @@ To create an unordered list, add dashes (-), asterisks (*), or plus signs (+) in
 - Third item
 - Fourth item
 
+## <a id="anchortext" /> Space
+
+**Types of testing**
+
+&nbsp; Manual Testing 
+
+&nbsp; Automation Testing
+
+
+## <a id="anchortext" /> Sentence in color
+
+${\color{red}Black-box\space \ testing\space \ also \space \ known\space \ as\space \ Behavioral\space \ Testing}$ 
+
+
+## <a id="anchortext" /> Sentence in color in middle
+
+$${\color{Purple}Black-box\space \ testing\space \ also \space \ known\space \ as\space \ Behavioral\space \ Testing}$$
+
+
+## <a id="anchortext" /> Highlight the sentence 
+
+```System testing tests not only the design, but also the behavior and even the believed expectations of the customer.```
+
+
+
 
 
 
