@@ -27,7 +27,10 @@
 
 ![MicrosoftTeams-image (32)](https://github.com/Vedantika1509/Ecommerce-website/assets/97672525/a1d57fd6-1062-446c-b0f9-cd997b334815)
 
+![MicrosoftTeams-image (34)](https://github.com/Vedantika1509/Ecommerce-website/assets/97672525/e1feae06-4b6f-4ecb-9d5d-5a6a495300e4)
+
 ![MicrosoftTeams-image (33)](https://github.com/Vedantika1509/Ecommerce-website/assets/97672525/2e71b905-0ed5-4876-8bdd-33a1a0b401df)
+
 
 
 
