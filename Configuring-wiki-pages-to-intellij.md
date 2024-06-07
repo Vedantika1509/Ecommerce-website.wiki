@@ -28,7 +28,7 @@
 ![MicrosoftTeams-image (36)](https://github.com/Vedantika1509/Ecommerce-website/assets/97672525/94eaab24-9cfe-434f-af44-17e3f6ec08cf)
 
 
-7. To see the preview of the documents in intellij itself we need to install ${\color{red}PlantUML\space\ Integration} $ plugin from the intellij marketplace. So we can preview the documents in the markdown language format.
+7. To see the preview of the documents in intellij itself we need to install ${\color{red}PlantUML\space\ Integration}$ plugin from the intellij marketplace. So we can preview the documents in the markdown language format.
 
 ![MicrosoftTeams-image (31)](https://github.com/Vedantika1509/Ecommerce-website/assets/97672525/8fbd025e-c9fd-44fc-b156-75791c0474de)
 
