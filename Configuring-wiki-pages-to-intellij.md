@@ -13,7 +13,7 @@
 
 ![MicrosoftTeams-image (29)](https://github.com/Vedantika1509/Ecommerce-website/assets/97672525/6541f8a0-96d9-4ab7-b7b0-aa0e70e33b29)
 
-4. _We need to copy the below highlighted GitHub web url  to import this wiki page locally in intellij for creating the documents. _
+4. _We need to copy the below highlighted GitHub web url  to import this wiki page locally in intellij for creating the documents._
 
 ![MicrosoftTeams-image (28)](https://github.com/Vedantika1509/Ecommerce-website/assets/97672525/16fc1f7c-c894-4682-9bc2-f11dd1a16b2a)
 
