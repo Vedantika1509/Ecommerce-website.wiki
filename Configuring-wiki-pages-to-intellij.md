@@ -13,9 +13,26 @@
 
 ![MicrosoftTeams-image (29)](https://github.com/Vedantika1509/Ecommerce-website/assets/97672525/6541f8a0-96d9-4ab7-b7b0-aa0e70e33b29)
 
-4)To get or import this project locally(intellij)we need to copy the below highlighted GitHub url in intellij
+4)We need to copy the below highlighted GitHub url  to import this wiki page locally in intellij. 
 
 ![MicrosoftTeams-image (28)](https://github.com/Vedantika1509/Ecommerce-website/assets/97672525/16fc1f7c-c894-4682-9bc2-f11dd1a16b2a)
+
+5)Once we import the project locally in intellij we can able to see the intial page which we created earlier.
+
+![MicrosoftTeams-image (30)](https://github.com/Vedantika1509/Ecommerce-website/assets/97672525/3eb97939-bdc2-4471-b6e1-6f9bdfd86214)
+
+6) To see the preview of the documents in intellij itself we need to install  PlantUML Integration plugin from the intellij marketplace. So we can preview the documents in the markdown language format.
+
+![MicrosoftTeams-image (31)](https://github.com/Vedantika1509/Ecommerce-website/assets/97672525/8fbd025e-c9fd-44fc-b156-75791c0474de)
+
+![MicrosoftTeams-image (32)](https://github.com/Vedantika1509/Ecommerce-website/assets/97672525/a1d57fd6-1062-446c-b0f9-cd997b334815)
+
+![MicrosoftTeams-image (33)](https://github.com/Vedantika1509/Ecommerce-website/assets/97672525/2e71b905-0ed5-4876-8bdd-33a1a0b401df)
+
+
+
+
+
 
 
 
