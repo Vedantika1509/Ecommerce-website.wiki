@@ -1,4 +1,4 @@
-**Steps for configuring wiki pages to intellij**
+## <a id="anchortext" /> **Steps for configuring wiki pages to intellij**
 
 
 _1)Open the Project and click on Wiki as shown in below diagram._
