@@ -110,6 +110,8 @@ parts of the specification or missing requirements.
 $${\color{red}Red}$$
 $${\color{red}Welcome \space \color{lightblue}To \space \color{orange}Stackoverflow}$$
 
+![alt text](https://github.com/Vedantika1509/Ecommerce-website/wiki/Flow-chart/img
+
 
 
 
