@@ -97,7 +97,9 @@ tended to think of white-box testing as being done at the unit level, it is used
 and system testing more frequently today. It can test paths within a unit, paths between units 
 during integration, and between subsystems during a systemlevel test. Though this method of 
 test design can uncover many errors or problems, It has the potential to miss unimplemented 
-parts of the specification or missing requirements. 
+parts of the specification or missing ```diff - text in red requirements.``` 
+
+
 
 ```diff
 - text in red
